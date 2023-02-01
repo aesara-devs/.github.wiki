@@ -13,7 +13,7 @@
   * https://github.com/aesara-devs/aemcmc/issues/62
   * https://github.com/aesara-devs/aemcmc/issues/61
   * https://github.com/aesara-devs/aemcmc/issues/57
-* Implement Dirichlet processes
+* Implement _actual_ Dirichlet processes.
 * Implement reversible-jump MCMC
   * https://github.com/aesara-devs/aemcmc/issues/27
 * Symbolic sampling loops.
