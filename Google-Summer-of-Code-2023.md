@@ -7,7 +7,7 @@ Mentors: Brandon Willard, Remi Louf, Dan Gerlanc, Kaustubh Chaudhari
   * https://github.com/aesara-devs/aesara/issues/695
 * Textual graph debugging interface (350-175 hours)
   * https://github.com/aesara-devs/aesara/issues/938
-* Add more JAX support. (350-175 hours)
+* Improve JAX transpilation support. (350-175 hours)
   * [JAX issues](https://github.com/aesara-devs/aesara/issues?q=is%3Aopen+is%3Aissue+label%3AJAX)
 
 # AePPL
