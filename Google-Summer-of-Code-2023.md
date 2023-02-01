@@ -12,6 +12,7 @@
 * Extend support for `Scan`/loop-based models in Aesara.
   * https://github.com/aesara-devs/aeppl/issues/178
 * Add more probability distributions.
+  * https://github.com/aesara-devs/aeppl/issues/212
 
 # AeMCMC
 
