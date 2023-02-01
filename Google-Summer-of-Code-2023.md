@@ -5,7 +5,7 @@ Mentors: Brandon Willard, Remi Louf, Dan Gerlanc, Kaustubh Chaudhari
 * Add support for NumPy generalized `ufunc` `Op`s.  (350 hours)
   * https://github.com/aesara-devs/aesara/pull/1215
   * https://github.com/aesara-devs/aesara/issues/695
-* Textual graph debugging interface (350-175 hours)
+* Add a Textual graph debugging interface (350-175 hours)
   * https://github.com/aesara-devs/aesara/issues/938
 * Improve JAX transpilation support. (350-175 hours)
   * [JAX issues](https://github.com/aesara-devs/aesara/issues?q=is%3Aopen+is%3Aissue+label%3AJAX)
