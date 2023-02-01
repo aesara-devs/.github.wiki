@@ -1,0 +1,1 @@
+* [Add support for NumPy generalized `ufunc` `Op`s](https://github.com/aesara-devs/aesara/issues/695)
