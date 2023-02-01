@@ -1,3 +1,5 @@
+Mentors: Brandon Willard, Remi Louf, Dan Gerlanc
+
 # Aesara
 
 * Add support for NumPy generalized `ufunc` `Op`s.
