@@ -1,12 +1,20 @@
 # Aesara
+
 * Add support for NumPy generalized `ufunc` `Op`s.
   * https://github.com/aesara-devs/aesara/issues/695
 * Textual graph debugging interface
   * https://github.com/aesara-devs/aesara/issues/938
+* Add more JAX support.
+  * [JAX issues](https://github.com/aesara-devs/aesara/issues?q=is%3Aopen+is%3Aissue+label%3AJAX)
+
 # AePPL
+
 * Extend support for `Scan`/loop-based models in Aesara.
   * https://github.com/aesara-devs/aeppl/issues/178
+* Add more probability distributions.
+
 # AeMCMC
+
 * Add new probability facts and samplers to AeMCMC.
   * https://github.com/aesara-devs/aemcmc/issues/46
   * https://github.com/aesara-devs/aemcmc/issues/63
