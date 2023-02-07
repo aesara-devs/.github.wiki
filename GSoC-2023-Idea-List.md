@@ -1,4 +1,4 @@
-Mentors: Brandon Willard, Remi Louf, Dan Gerlanc, Kaustubh Chaudhari
+Mentors: Brandon Willard, Rémi Louf, Dan Gerlanc, Zolisa Bleki, Kaustubh Chaudhari
 
 # Aesara
 
