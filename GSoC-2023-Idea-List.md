@@ -1,6 +1,6 @@
 Mentors: Brandon Willard, Rémi Louf, Dan Gerlanc, Zolisa Bleki, Kaustubh Chaudhari
 
-For information on applying, see the [contributor guidance](https://github.com/aesara-devs/.github/wiki/GSoC-Contributor-Guidance)
+For information on applying, see the [contributor guidance](https://github.com/aesara-devs/.github/wiki/GSoC-Contributor-Guidance).
 
 # Aesara
 
